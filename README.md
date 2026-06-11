@@ -1,20 +1,44 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
-</div>
+# The Royal Dine
 
-# Run and deploy your AI Studio app
+A luxury fine dining restaurant website with an elegant, cinematic, and premium design. Built with React, TypeScript, Vite, Tailwind CSS, and Motion.
 
-This contains everything you need to run your app locally.
+## Features
 
-View your app in AI Studio: https://ai.studio/apps/40ac67a7-8fc7-4f8d-94b5-1075c7a6a2c5
+- Cinematic hero section and smooth scroll navigation
+- Animated menu, gallery, dining experiences, and chef specials
+- Guest reviews and an interactive reservation flow
+- Location and concierge contact details
+- Fully responsive, accessible layout
 
-## Run Locally
+## Tech Stack
 
-**Prerequisites:**  Node.js
+- **React 19** + **TypeScript**
+- **Vite** for development and bundling
+- **Tailwind CSS** for styling
+- **Motion** for animations
+- **lucide-react** for icons
 
+## Getting Started
+
+**Prerequisites:** [Node.js](https://nodejs.org/) 18 or newer.
 
 1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+   ```bash
+   npm install
+   ```
+2. Start the development server:
+   ```bash
+   npm run dev
+   ```
+   The app runs at `http://localhost:3000`.
+
+## Available Scripts
+
+- `npm run dev` — start the local development server
+- `npm run build` — build the production bundle into `dist/`
+- `npm run preview` — preview the production build locally
+- `npm run lint` — type-check the project with TypeScript
+
+## License
+
+Released under the [MIT License](LICENSE). Free to use, modify, and distribute.

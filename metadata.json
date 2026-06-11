@@ -1,6 +1,0 @@
-{
-  "name": "The Royal Dine",
-  "description": "A luxury fine dining restaurant website with an elegant, cinematic, and premium design.",
-  "requestFramePermissions": [],
-  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
-}
